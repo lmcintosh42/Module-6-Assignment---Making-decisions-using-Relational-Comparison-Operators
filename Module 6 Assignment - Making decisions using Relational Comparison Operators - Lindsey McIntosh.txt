@@ -1,0 +1,40 @@
+// To create a bill summary for the Dash Cell Phone Company //
+
+Declarations:
+Area Code = 10 numbers
+100 Messages <= charge $5
+101-300 Messages >= $.03 
+301 Messages >= $.02
+Messages Sent = 100 Messages + 101-300 Messages + 301 Messages
+Total Federal / State / Local Taxes = + %14 to bill 
+Customer Bill Date = 28th of every month
+
+
+Prompt User to Enter Area Code
+	If != 10 numbers then
+	Display(“Invalid Entry”)
+	If = 10 numbers then
+	Display(“Welcome”)
+
+
+Total Messages sent = message + 1
+	Until end of customer bill date 
+If today is customer bill date OR today != customer bill date + 1 day
+
+
+Calculate Messages Sent:
+If Messages Sent =100 Messages then
+	Add $5.00 to Total Bill
+If Messages Sent = 101-300 Messages then
+	Add $.03 per Message
+If Messages Sent >= 301 then
+	Add $.02 per Message 
+Calculate Messages Sent then 
+	If Total Messages > 100 THEN 
+	Display Total Bill After Messages
+
+
+Calculate Federal / State / Local taxes:
+	Calculate Federal / State / Local Taxes = Total Bill *(14%) THEN 
+	ADD Federal / State / Local taxes + Total Bill
+	If Taxes > $10 Display Total Bill After Taxes 
